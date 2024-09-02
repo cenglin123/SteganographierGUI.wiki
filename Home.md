@@ -1,4 +1,4 @@
-请按照顺序阅读下面的文章
+# 以下文章为正文的补充，按照顺序阅读即可
 
 ## [1. 关于评论区地毯式炸链现象的一些测试及初步猜想](https://github.com/cenglin123/SteganographierGUI/wiki/%E5%85%B3%E4%BA%8E%E8%AF%84%E8%AE%BA%E5%8C%BA%E5%9C%B0%E6%AF%AF%E5%BC%8F%E7%82%B8%E9%93%BE%E7%8E%B0%E8%B1%A1%E7%9A%84%E4%B8%80%E4%BA%9B%E6%B5%8B%E8%AF%95%E5%8F%8A%E5%88%9D%E6%AD%A5%E7%8C%9C%E6%83%B3)
 
