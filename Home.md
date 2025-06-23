@@ -3,6 +3,8 @@
 ## [1. 防炸教程：如何安全分享资源？](https://github.com/cenglin123/SteganographierGUI/wiki/%E9%98%B2%E7%82%B8%E6%95%99%E7%A8%8B%EF%BC%9A%E5%A6%82%E4%BD%95%E5%AE%89%E5%85%A8%E5%88%86%E4%BA%AB%E8%B5%84%E6%BA%90%EF%BC%9F)
 
 本文原帖在绅士仓库，作为安全分享系列文章的总集，成体系的总结了目前对于安全分享领域的一些有用知识，目的在于给乐于分享的人一个可以参考的教程/手册。
+![](https://file.cangku.moe/images/d0dc54d43f963ff3345b6d78533c11ad.webp)
+
 
 ## [2. 关于评论区地毯式炸链现象的一些测试及初步猜想](https://github.com/cenglin123/SteganographierGUI/wiki/%E5%85%B3%E4%BA%8E%E8%AF%84%E8%AE%BA%E5%8C%BA%E5%9C%B0%E6%AF%AF%E5%BC%8F%E7%82%B8%E9%93%BE%E7%8E%B0%E8%B1%A1%E7%9A%84%E4%B8%80%E4%BA%9B%E6%B5%8B%E8%AF%95%E5%8F%8A%E5%88%9D%E6%AD%A5%E7%8C%9C%E6%83%B3)
 
